@@ -1,6 +1,6 @@
 Welcome to the Open-Shen wiki!
 
 # Installation
-A tutorial for installing Open-Shen can be found [here](https://github.com/KingRainbow44/Open-Shen/wiki).
+A tutorial for installing Open-Shen can be found [here](https://github.com/KingRainbow44/Open-Shen/wiki/Installing).
 # Configuring
 A guide for configuring Open-Shen can be found [here](https://github.com/KingRainbow44/Open-Shen/wiki).
