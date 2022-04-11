@@ -27,7 +27,7 @@ To install Open Shen:
    3. `protocol`: Add the protobuffer definitions for your Yuan Shen client to this directory.
    4. `packets`/`rawPackets`: Add dummy packet responses for your Yuan Shen client to this directory.
 4. Configure a version of Yuan Shen for the server to use.
-   1. A guide to this can be found [here](https://github.com/KingRainbow44/Open-Shen/wiki).
+   1. A guide to this can be found [here](https://github.com/KingRainbow44/Open-Shen/wiki/Configuring#version-configuration).
 5. Run Open Shen.
 
 # Connecting
